@@ -1,2 +1,16 @@
-# ESP32-Sensor-Integration
-Collection of ESP32 sensor interfacing projects including MPU6050, DS18B20, KY-039 pulse sensor, and AD8232 ECG sensor.
+
+#ESP32-Sensor-Integration
+│
+├── MPU6050_Test
+│   └── mpu6050.ino
+│
+├── DS18B20_Test
+│   └── ds18b20.ino
+│
+├── KY039_Test
+│   └── ky039.ino
+│
+├── AD8232_Test
+│   └── ad8232.ino
+│
+└── README.md
